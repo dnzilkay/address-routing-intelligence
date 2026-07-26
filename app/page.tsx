@@ -456,9 +456,9 @@ export default function Home() {
             <strong>CASE STUDY NOTU</strong>
             <p>
               Bu ekrandaki bölge kodu, kapasite, kapsama ve referans nokta
-              değerleri sentetik bir hub profilidir. Aşağıdaki bölüm orijinal
-              model pipeline’ını, bu ekran ise yayınlanabilir ürün uyarlamasını
-              anlatır.
+              değerleri sentetik bir hub profilidir. Aşağıdaki bölüm ders
+              ödevindeki model pipeline’ını, bu ekran ise yayınlanabilir ürün
+              uyarlamasını anlatır.
             </p>
           </div>
         </aside>
@@ -468,7 +468,7 @@ export default function Home() {
         <div className="case-study-heading">
           <div className="section-kicker">
             <span>03</span>
-            ORİJİNAL ARAŞTIRMA KATMANI
+            VERİ MADENCİLİĞİ DERSİ ÖDEVİ
           </div>
           <h2>Adres karmaşasından coğrafi bölgelere.</h2>
           <p>
@@ -709,9 +709,86 @@ export default function Home() {
           </p>
         </aside>
 
+        <section
+          className="public-package"
+          aria-labelledby="public-package-title"
+        >
+          <div className="package-intro">
+            <span className="article-index">E / PUBLIC ÖDEV PAKETİ</span>
+            <h3 id="public-package-title">
+              Kod, notebook ve sentetik veri birlikte.
+            </h3>
+            <p>
+              Gerçek adres satırları paylaşılmadan ödevin nasıl çalıştığı
+              incelenebilir. Public paket; normalizasyonu, Ward tarzı
+              kümelemeyi, en yakın merkez atamasını ve mesafe ağırlıklı KNN
+              akışını küçük bir sentetik veri üzerinde yeniden üretir.
+            </p>
+
+            <div className="artifact-links">
+              <a
+                href="https://github.com/dnzilkay/address-routing-intelligence/blob/main/analysis/address_pipeline.py"
+                target="_blank"
+                rel="noreferrer"
+              >
+                <span>
+                  <strong>Python pipeline</strong>
+                  <small>Normalizasyon · cluster · KNN</small>
+                </span>
+                <b>↗</b>
+              </a>
+              <a
+                href="https://github.com/dnzilkay/address-routing-intelligence/blob/main/notebooks/address_mining_demo.ipynb"
+                target="_blank"
+                rel="noreferrer"
+              >
+                <span>
+                  <strong>Çalıştırılabilir notebook</strong>
+                  <small>Ödev akışının adım adım demosu</small>
+                </span>
+                <b>↗</b>
+              </a>
+              <a
+                href="https://github.com/dnzilkay/address-routing-intelligence/blob/main/models/demo_model.json"
+                target="_blank"
+                rel="noreferrer"
+              >
+                <span>
+                  <strong>Şeffaf demo model</strong>
+                  <small>Centroid ve KNN yapılandırması</small>
+                </span>
+                <b>↗</b>
+              </a>
+            </div>
+          </div>
+
+          <div className="sample-transform">
+            <div className="sample-heading">
+              <span>SENTETİK ÖRNEK / 01</span>
+              <strong>Ham metinden model girdisine</strong>
+            </div>
+            <div className="sample-line">
+              <span>HAM</span>
+              <code>Örnek Mh. Veri Sk. No: 1, İzmir</code>
+            </div>
+            <div className="sample-line emphasized">
+              <span>NORMALİZE</span>
+              <code>örnek mahallesi veri sokagi no 1 izmir</code>
+            </div>
+            <div className="sample-line">
+              <span>MODEL</span>
+              <code>latitude · longitude · demo_merkez</code>
+            </div>
+            <p>
+              Bu kayıt ve koordinatlar yalnızca veri biçimini göstermek için
+              üretilmiştir; gerçek kişi veya teslimat verisi değildir.
+            </p>
+          </div>
+        </section>
+
         <div className="publication-boundary">
           <div>
-            <span>ORİJİNAL PIPELINE’DA</span>
+            <span>DERS ÖDEVİNDE</span>
             <h3>Daha zengin model çıktısı</h3>
             <ul>
               <li>Cluster kimliği ve merkeze uzaklık</li>
@@ -728,8 +805,8 @@ export default function Home() {
               <li>Gerçek zamanlı adres ve koordinat çözümleme</li>
               <li>8 sentetik hub ve açıklayıcı ağ profili</li>
               <li>Haversine ile şeffaf mesafe sıralaması</li>
-              <li>Ham veri, model dosyası ve üretilmiş çıktı yok</li>
-              <li>Orijinal model çalışıyormuş gibi bir iddia yok</li>
+              <li>Gerçek ham veri ve özel eğitim artefact’ı yok</li>
+              <li>Eğitilmiş özel model çalışıyormuş gibi bir iddia yok</li>
             </ul>
           </div>
         </div>
