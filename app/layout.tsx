@@ -7,8 +7,13 @@ export const metadata: Metadata = {
   description:
     "Veri Madenciliği dersi kapsamında hazırlanan adres normalizasyonu, coğrafi kümeleme ve konum zekâsı çalışmasının etkileşimli sunumu.",
   icons: {
-    icon: "/favicon.svg",
-    shortcut: "/favicon.svg",
+    icon: [
+      {
+        url: "/address-routing-icon.svg",
+        type: "image/svg+xml",
+      },
+    ],
+    shortcut: "/address-routing-icon.svg",
   },
   openGraph: {
     title: "Address Routing Intelligence",
