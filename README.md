@@ -6,6 +6,10 @@ modelleme ödevinin etkileşimli web sunumu.
 **Ödevi hazırlayanlar:** [Deniz İlkay](https://github.com/dnzilkay) ·
 [Fırat](https://github.com/firathdr)
 
+[Canlı demo](https://address-routing.dnzilkay.com)
+
+![Address Routing Intelligence veri madenciliği görselleştirmesi](public/address-routing-intelligence-cover.jpg)
+
 ## Ödev hakkında
 
 Ödevin amacı, farklı biçimlerde yazılmış adresleri temizleyerek coğrafi
