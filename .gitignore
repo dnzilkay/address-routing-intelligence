@@ -2,6 +2,8 @@
 
 # dependencies
 /node_modules
+__pycache__/
+*.py[cod]
 /.pnp
 .pnp.*
 .yarn/*
@@ -54,3 +56,8 @@ map.html
 harita*.html
 data/
 datasets/
+
+# public, synthetic course-assignment sample
+!data/
+data/*
+!data/demo_addresses.csv

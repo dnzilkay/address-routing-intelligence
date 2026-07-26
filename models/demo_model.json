@@ -1,0 +1,79 @@
+{
+  "scope": "synthetic_public_demo",
+  "cluster_model": {
+    "algorithm": "ward_style_agglomerative_demo",
+    "feature_columns": [
+      "latitude",
+      "longitude"
+    ],
+    "means": [
+      38.44085,
+      27.17175
+    ],
+    "scales": [
+      0.02184527027375399,
+      0.043011732895417126
+    ],
+    "centroids_scaled": [
+      [
+        -0.9986906269993735,
+        -0.9993397252290914
+      ],
+      [
+        0.998690626999482,
+        0.999339725229119
+      ]
+    ],
+    "assignments": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ]
+  },
+  "knn": {
+    "n_neighbors": 3,
+    "weights": "distance",
+    "metric": "euclidean_on_standardized_coordinates",
+    "records": [
+      {
+        "address": "Örnek Mh. Veri Sk. No: 1, İzmir",
+        "label": "demo_merkez",
+        "latitude": 38.4192,
+        "longitude": 27.1287
+      },
+      {
+        "address": "Ornek Mah. Veri Sok. No 3 İzmir",
+        "label": "demo_merkez",
+        "latitude": 38.4201,
+        "longitude": 27.1302
+      },
+      {
+        "address": "Örnek Mahallesi Analiz Caddesi No: 5",
+        "label": "demo_merkez",
+        "latitude": 38.4178,
+        "longitude": 27.1274
+      },
+      {
+        "address": "Model Mh. Küme Sk. No: 2, İzmir",
+        "label": "demo_dogu",
+        "latitude": 38.4627,
+        "longitude": 27.2141
+      },
+      {
+        "address": "Model Mahallesi Kume Sokak No 4 İzmir",
+        "label": "demo_dogu",
+        "latitude": 38.4642,
+        "longitude": 27.2173
+      },
+      {
+        "address": "Model Mh. Sınıflandırma Cd. No: 6",
+        "label": "demo_dogu",
+        "latitude": 38.4611,
+        "longitude": 27.2128
+      }
+    ]
+  }
+}

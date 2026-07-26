@@ -33,12 +33,18 @@ test("renders the address routing case study", async () => {
   assert.match(html, /En yakın hub\./);
   assert.match(html, /Adresler kaydedilmez/);
   assert.match(html, /sentetik bir hub profilidir/);
-  assert.match(html, /ORİJİNAL ARAŞTIRMA KATMANI/);
+  assert.match(html, /VERİ MADENCİLİĞİ DERSİ ÖDEVİ/);
   assert.match(html, /VERİ DARALTMA HUNİSİ/);
   assert.match(html, /Neden 20 cluster/);
   assert.match(html, /Model karşılaştırması/);
   assert.match(html, /bölgesel tutarlılığı/);
+  assert.match(html, /PUBLIC ÖDEV PAKETİ/);
+  assert.match(html, /Çalıştırılabilir notebook/);
+  assert.match(html, /örnek mahallesi veri sokagi no 1 izmir/);
   assert.match(html, /YAYIN DEMOSUNDA/);
-  assert.match(html, /Orijinal model çalışıyormuş gibi bir iddia yok/);
+  assert.match(
+    html,
+    /Eğitilmiş özel model çalışıyormuş gibi bir iddia yok/,
+  );
   assert.doesNotMatch(html, /codex-preview|SkeletonPreview|kurye/i);
 });
